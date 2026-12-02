@@ -1,110 +1,123 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mazen Pharaoh Style | Barber Booking - حلاق على الطريقة الفرعونية</title>
-<meta name="description" content="موقع حجز تجريبي لصالون حلاقة: خدمات وأسعار، حلاقين، مواعيد، مشروبات، وموقع على الخريطة. .">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Aref+Ruqaa:wght@700&family=Cinzel:wght@700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كات ستايل | حجز أونلاين لصالون حلاقة (نسخة تجريبية)</title>
+<meta name="description" content="نسخة تجريبية: موقع حجز أونلاين لصالون حلاقة. اختار الخدمة والحلاق والميعاد واحجز في ثواني.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--g:#d9a93f;--g2:#f2d27a;--b:#16307a;--bk:#0b0a09;--c:#171412;--t:#f4ede0;--m:#b9ad98}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bk);color:var(--t);font-family:Cairo,sans-serif;line-height:1.7}
-a{color:inherit;text-decoration:none}.w{max-width:1100px;margin:auto;padding:0 18px}
-.demo{background:var(--g);color:#1a1205;text-align:center;font-weight:800;padding:6px 10px;font-size:14px}
-header{position:sticky;top:0;z-index:9;background:#0b0a09ee;backdrop-filter:blur(8px);border-bottom:1px solid #d9a93f55}
-.nav{display:flex;align-items:center;justify-content:space-between;height:62px}.logo{font-family:'Cinzel',serif;font-weight:700;font-size:24px;color:var(--g2)}
-.nav nav{display:flex;gap:18px;font-size:15px}.nav nav a{color:var(--m)}.nav nav a:hover{color:var(--g2)}
-.btn{display:inline-block;background:linear-gradient(135deg,var(--g2),var(--g));color:#1a1205;font-weight:800;border:0;border-radius:12px;padding:12px 26px;font-size:17px;cursor:pointer;font-family:inherit}
-.btn.o{background:none;border:2px solid var(--g);color:var(--g2)}
-.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:linear-gradient(90deg,#0b0a09f2 25%,#0b0a0999),url(https://images.pexels.com/photos/13138476/pexels-photo-13138476.jpeg?auto=compress&cs=tinysrgb&w=1600) center/cover}
-.hero h1{font-size:clamp(38px,7vw,78px);line-height:1.15;margin:8px 0}.hero h1 span{color:var(--g2);font-family:'Aref Ruqaa'}
-.hero p{max-width:540px;color:#e2d8c6;font-size:19px}.sc{font-size:60px;display:inline-block;animation:cut 2.4s infinite}@keyframes cut{50%{transform:rotate(-18deg)}}
-.stats{display:flex;gap:34px;margin-top:30px;flex-wrap:wrap}.stats b{display:block;font-size:30px;color:var(--g2)}.stats small{color:var(--m)}
-.band{height:14px;background:repeating-linear-gradient(90deg,var(--g) 0 24px,var(--b) 24px 48px)}
-section{padding:70px 0}h2{font-size:38px;margin:0 0 6px;color:var(--g2)}.sub{color:var(--m);margin:0 0 30px}
+:root{--bg:#0e0e10;--card:#18181c;--line:#2a2a31;--gold:#d4a24c;--txt:#f4f1ea;--mut:#a6a39a;--ok:#3ecf8e;--bad:#ef5350}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:'Cairo','Noto Kufi Arabic',sans-serif;line-height:1.6}
+.demo{background:var(--gold);color:#111;text-align:center;font-weight:800;padding:6px 10px;font-size:14px}
+header{position:sticky;top:0;z-index:5;background:#0e0e10ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+.logo{font-weight:900;font-size:24px;color:var(--gold);letter-spacing:.5px}
+.nav a{color:var(--txt);text-decoration:none;margin-inline-start:18px;font-weight:600;font-size:15px}
+.btn{display:inline-block;background:var(--gold);color:#111;border:0;border-radius:12px;padding:12px 26px;font:800 17px 'Cairo',sans-serif;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.1)}.btn.ghost{background:transparent;color:var(--gold);border:2px solid var(--gold)}
+.hero{min-height:78vh;display:flex;align-items:center;background:radial-gradient(circle at 80% 20%,#3b2b10aa,transparent 55%),linear-gradient(180deg,#0e0e10,#14141a)}
+.wrap{max-width:1100px;margin:auto;padding:0 20px}
+.hero h1{font-size:clamp(38px,7vw,76px);font-weight:900;margin:0 0 10px;line-height:1.15}
+.hero h1 span{color:var(--gold)}
+.hero p{font-size:20px;color:var(--mut);max-width:560px;margin:0 0 28px}
+.stats{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}.stats b{display:block;font-size:30px;color:var(--gold)}.stats small{color:var(--mut)}
+section{padding:70px 0}h2{font-size:34px;margin:0 0 6px;font-weight:900}.sub{color:var(--mut);margin:0 0 30px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
-.card{background:var(--c);border:1px solid #d9a93f33;border-radius:16px;padding:20px}.card:hover{border-color:var(--g)}
-.svc{display:flex;justify-content:space-between;gap:10px}.svc b{font-size:18px}.svc .p{color:var(--g2);font-weight:800;white-space:nowrap}.svc small{color:var(--m);display:block}
-.pharaoh{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center}.pharaoh img{width:100%;border-radius:20px;border:3px solid var(--g);max-height:480px;object-fit:cover}
-.bar{background:#101a3a;border-radius:16px;padding:22px;border:1px solid #2b4aa5}
-.bc{text-align:center}.bc img{width:100%;height:290px;object-fit:cover;object-position:top;border-radius:14px;margin-bottom:12px;border:2px solid #d9a93f55}.bc b{font-size:20px}.bc small{display:block;color:var(--m)}
-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:block;margin:12px 0 6px;color:var(--g2);font-weight:600}
-input,select,textarea{width:100%;background:#0f0d0b;border:1px solid #d9a93f55;color:var(--t);border-radius:10px;padding:12px;font:inherit}
-.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{padding:8px 14px;border:1px solid #d9a93f77;border-radius:10px;cursor:pointer;background:#0f0d0b;font-size:15px}.chip.on{background:var(--g);color:#1a1205;font-weight:800}.chip.x{opacity:.35;text-decoration:line-through;cursor:not-allowed}
-.tot{display:flex;justify-content:space-between;font-size:22px;margin:18px 0;padding:14px;background:#0f0d0b;border-radius:12px;border:1px dashed var(--g)}
-.ok{display:none;background:#10281d;border:1px solid #2fbf7f;border-radius:16px;padding:20px;margin-top:18px}.code{font-size:38px;color:var(--g2);letter-spacing:5px;font-weight:800}
-.map iframe{width:100%;height:340px;border:0;border-radius:16px}.loc{display:grid;grid-template-columns:1fr 1.5fr;gap:24px}
-details{background:var(--c);border-radius:12px;padding:14px 18px;margin:10px 0;border:1px solid #d9a93f33}summary{cursor:pointer;font-weight:700}
-footer{padding:34px 0;text-align:center;color:var(--m);border-top:1px solid #d9a93f33;font-size:14px}
-@media(max-width:800px){.nav nav{display:none}.pharaoh,.loc,form .row{grid-template-columns:1fr}.hero{min-height:80vh}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.svc{display:flex;flex-direction:column;justify-content:space-between;min-height:150px}
+.svc h3{margin:0 0 4px;font-size:20px}.svc .d{color:var(--mut);font-size:14px}
+.svc .row{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.price{color:var(--gold);font-weight:900;font-size:22px}
+.barber{text-align:center}.av{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,var(--gold),#7a5518);margin:0 auto 10px;display:grid;place-items:center;font-size:30px;font-weight:900;color:#111}
+.barber small{color:var(--mut)}
+form{display:grid;gap:14px;grid-template-columns:1fr 1fr}form .full{grid-column:1/-1}
+label{font-weight:700;font-size:14px;color:var(--mut);display:block;margin-bottom:6px}
+input,select{width:100%;background:#101014;border:1px solid var(--line);color:var(--txt);border-radius:10px;padding:12px;font:600 16px 'Cairo',sans-serif}
+input:focus,select:focus{outline:2px solid var(--gold)}
+.slots{display:flex;flex-wrap:wrap;gap:8px}.slot{padding:9px 14px;border-radius:10px;border:1px solid var(--line);background:#101014;color:var(--txt);cursor:pointer;font:700 15px 'Cairo',sans-serif}
+.slot.sel{background:var(--gold);color:#111;border-color:var(--gold)}.slot[disabled]{opacity:.3;text-decoration:line-through;cursor:not-allowed}
+.sum{background:#101014;border:1px dashed var(--gold);border-radius:12px;padding:14px;font-weight:700}
+.err{color:var(--bad);font-weight:700;min-height:22px}
+.ok{background:#0f2a1f;border:1px solid var(--ok);border-radius:16px;padding:22px;display:none}.ok h3{color:var(--ok);margin:0 0 8px}
+.code{font-size:30px;font-weight:900;letter-spacing:3px;color:var(--gold)}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}.faq summary{cursor:pointer;font-weight:800}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--mut);text-align:center;font-size:14px}
+@media(max-width:640px){form{grid-template-columns:1fr}.nav a.hide{display:none}.hero{min-height:70vh}}
+</style>
+</head>
+<body>
+<div class="demo">نسخة تجريبية (Demo) - الاسم والأسعار والحجوزات مش حقيقية</div>
+<header><div class="nav wrap"><div class="logo">كات ستايل ✂</div>
+<nav><a class="hide" href="#services">الخدمات</a><a class="hide" href="#barbers">الحلاقين</a><a class="hide" href="#faq">أسئلة</a><a class="btn" href="#book" style="padding:8px 18px;font-size:15px;margin-inline-start:18px;color:#111">احجز</a></nav></div></header>
 
-html[lang=en]{direction:ltr}html[lang=en] body{direction:ltr}html[lang=en] .ar{display:none}html:not([lang=en]) .en{display:none}
-body.light{--bk:#faf6ee;--c:#fff;--t:#1d1710;--m:#6b5f4c}body.light header{background:#faf6eeee}body.light #top h1,body.light .hero p{color:#f4ede0}body.light section[style*="100e0c"]{background:#f1e9d8!important}body.light input,body.light select,body.light textarea,body.light .chip,body.light .tot{background:#fff;color:#1d1710}body.light .chip.on{color:#1a1205}
-.tg{background:none;border:1px solid var(--g);color:var(--g2);border-radius:10px;padding:5px 11px;cursor:pointer;font-family:inherit;font-weight:700}
-.splash{position:fixed;inset:0;z-index:99;background:#0b0a09;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;animation:sp 2.4s forwards;pointer-events:none}.splash .si{font-size:90px;animation:cut 1s infinite}.splash b{font-family:Cinzel,serif;color:#f2d27a;font-size:26px;letter-spacing:3px}@keyframes sp{0%,70%{opacity:1}100%{opacity:0;visibility:hidden}}
-.hero h1,.hero p,.stats{animation:up 1s both .5s}.hero p+p{animation-delay:.8s}.stats{animation-delay:1.1s}@keyframes up{from{opacity:0;transform:translateY(30px)}}
-.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
-</style></head><body>
+<div class="hero"><div class="wrap">
+<h1>قص شعرك<br><span>من غير انتظار</span></h1>
+<p>اختار الخدمة والحلاق والميعاد، واحجز في أقل من دقيقة. من غير مكالمات ومن غير طابور.</p>
+<a class="btn" href="#book">احجز دلوقتي</a> <a class="btn ghost" href="#services">شوف الأسعار</a>
+<div class="stats"><div><b>٣</b><small>حلاقين</small></div><div><b>٦</b><small>خدمات</small></div><div><b>٩ص - ١١م</b><small>مواعيد الشغل</small></div></div>
+</div></div>
 
-<div class="splash"><div class="si">✂</div><b>MAZEN PHARAOH STYLE</b></div><header><div class="w nav"><a class="logo" href="#top">✂ Mazen Pharaoh Style</a><nav><a href="#services">الخدمات</a><a href="#barbers">الحلاقين</a><a href="#book">الحجز</a><a href="#loc">المكان</a><a href="#faq">أسئلة</a></nav><span><button class="tg" id="lg">EN</button> <button class="tg" id="dm">☀</button> <a class="btn" href="#book" style="padding:8px 18px;font-size:15px"><span class="ar">احجز</span><span class="en">Book</span></a></span></div></header>
-<div id="top" class="hero"><div class="w"><div class="sc">✂</div><h1>قص شعرك<br><span>من غير انتظار</span></h1><p>ستايل ملوكي على الطريقة الفرعونية. اختار الخدمة والحلاق والميعاد، واحجز في أقل من دقيقة. من غير مكالمات ومن غير طابور.</p><p><a class="btn" href="#book">احجز دلوقتي</a> &nbsp; <a class="btn o" href="#services">شوف الأسعار</a></p><div class="stats"><div><b>٣</b><small>حلاقين</small></div><div><b>٨</b><small>خدمات</small></div><div><b>٩ ص - ١٢ م</b><small>مواعيد الشغل</small></div></div></div></div>
-<div class="band"></div>
-<section id="services"><div class="w"><h2>الخدمات والأسعار</h2><p class="sub">اضغط على الخدمة اللي عايزها في الحجز تحت.</p><div class="grid" id="sv"></div>
-<h2 style="font-size:28px;margin-top:40px">إضافات تحبها</h2><div class="grid" id="ex"></div></div></section>
-<section style="background:#100e0c"><div class="w pharaoh"><img src="https://images.pexels.com/photos/34642205/pexels-photo-34642205.jpeg?auto=compress&cs=tinysrgb&w=900" alt="قناع فرعوني ذهبي"><div><h2>ستايل الفراعنة</h2><p style="font-size:19px">الفراعنة كانوا أول ناس اهتموا بالحلاقة والعناية بالشعر والدقن. واحنا بنكمل الحكاية: مقص نضيف، ماكينة مظبوطة، ومنشفة سخنة، وإنت قاعد على كرسي مريح.</p><img src="https://images.pexels.com/photos/7697711/pexels-photo-7697711.jpeg?auto=compress&cs=tinysrgb&w=800" alt="مقص وأدوات حلاقة" style="height:190px;margin:10px 0;border-radius:16px;border:2px solid var(--g);width:100%;object-fit:cover"><div class="bar">✦ أدوات متعقمة لكل زبون<br>✦ مشروب على حسابنا مع الخدمة<br>✦ ميعاد محجوز يعني مفيش انتظار</div></div></div></section>
-<section id="barbers"><div class="w"><h2>الحلاقين</h2><p class="sub">فريق شغال بخبرة وإيد خفيفة.</p><div class="grid" id="bb"></div></div></section>
-<section id="book" style="background:#100e0c"><div class="w"><h2>احجز ميعادك</h2><p class="sub">اختار وقتك وهتاخد كود حجز على طول.</p>
-<form id="f" class="card"><div class="row"><div><label>الاسم</label><input id="nm" required placeholder="اسمك"></div><div><label>رقم الموبايل</label><input id="ph" required inputmode="numeric" placeholder="01XXXXXXXXX"></div></div>
-<label>الخدمة</label><select id="sel"></select><label>الحلاق</label><div class="chips" id="bch"></div>
-<label>اليوم</label><div class="chips" id="dch"></div><label>الساعة</label><div class="chips" id="tch"></div>
-<label>مشروب مجاني معاك</label><div class="chips" id="drk"></div><label>إضافات</label><div class="chips" id="exch"></div>
-<div class="tot"><span>الإجمالي</span><b id="tt">0 ج</b></div><button class="btn" type="submit">تأكيد الحجز</button></form>
-<div class="ok" id="ok"></div>
-<div class="card" style="margin-top:18px"><b>إلغاء حجز</b><div style="display:flex;gap:10px;margin-top:8px"><input id="cc" placeholder="كود الحجز"><button class="btn o" id="cb" type="button">إلغاء</button></div><div id="cm" style="color:var(--m);margin-top:6px"></div></div></div></section>
-<section id="loc"><div class="w"><h2>المكان</h2><p class="sub">وسط البلد، الإسماعيلية.</p><div class="loc"><div class="card"><b>Mazen Pharaoh Style</b><p>وسط البلد، الإسماعيلية<br>كل يوم من ٩ الصبح لـ ١٢ بالليل<br>الجمعة من ٢ الضهر</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=30.5965,32.2715">اتجاهات على الخريطة</a></div><div class="map"><iframe loading="lazy" title="خريطة" src="https://www.openstreetmap.org/export/embed.html?bbox=32.2600,30.5900,32.2830,30.6030&layer=mapnik&marker=30.5965,32.2715"></iframe></div></div></div></section>
-<section id="faq" style="background:#100e0c"><div class="w"><h2>أسئلة</h2>
-<details><summary>أحجز إزاي؟</summary>اختار الخدمة والحلاق واليوم والساعة، واكتب اسمك ورقمك، وهتاخد كود حجز.</details>
-<details><summary>أقدر ألغي؟</summary>أيوه، من خانة إلغاء بالكود.</details>
+<section id="services"><div class="wrap"><h2>الخدمات والأسعار</h2><p class="sub">اضغط احجز على الخدمة اللي عايزها</p><div class="grid" id="svcs"></div></div></section>
+<section id="barbers" style="background:#111115"><div class="wrap"><h2>الحلاقين</h2><p class="sub">اختار حلاقك المفضل أو سيبها لأي حد متاح</p><div class="grid" id="brb"></div></div></section>
 
-<details><summary>عايز موقع زي ده لمحلي؟</summary>كلمنا على واتساب 01270781980.</details></div></section>
-<footer>© Mazen Pharaoh Style · Photos: Pexels</footer>
+<section id="book"><div class="wrap"><h2>احجز ميعادك</h2><p class="sub">الأوقات المحجوزة بتتقفل لوحدها</p>
+<div class="card"><form id="f" novalidate>
+<div><label>الاسم</label><input id="name" placeholder="اسمك"></div>
+<div><label>رقم الموبايل</label><input id="phone" inputmode="tel" placeholder="01xxxxxxxxx"></div>
+<div><label>الخدمة</label><select id="svc"></select></div>
+<div><label>الحلاق</label><select id="brbSel"></select></div>
+<div class="full"><label>اليوم</label><input type="date" id="date"></div>
+<div class="full"><label>الساعة</label><div class="slots" id="slots"></div></div>
+<div class="full sum" id="sum">اختار الخدمة واليوم والساعة</div>
+<div class="full err" id="err"></div>
+<div class="full"><button class="btn" type="submit">تأكيد الحجز</button></div>
+</form></div>
+<div class="ok" id="ok"><h3>تم الحجز ✔</h3><div id="okt"></div><p>كود الحجز بتاعك:</p><div class="code" id="okc"></div>
+<p style="color:var(--mut)">احتفظ بالكود. تقدر تلغي بيه من هنا تحت.</p></div>
+<div class="card" style="margin-top:16px"><b>إلغاء حجز</b><div style="display:flex;gap:10px;margin-top:10px"><input id="cc" placeholder="كود الحجز" style="max-width:260px"><button class="btn ghost" id="cb" type="button">إلغاء</button></div><div id="cm" style="margin-top:8px;font-weight:700"></div></div>
+</div></section>
+
+<section id="faq"><div class="wrap faq"><h2>أسئلة بتتسأل</h2><br>
+<details><summary>الحجز بيتأكد إزاي؟</summary><p>بعد التأكيد بيظهرلك كود حجز. الحجز في النسخة دي بيتحفظ على جهازك بس، لأنها تجريبية.</p></details>
+<details><summary>أقدر ألغي؟</summary><p>أيوه، بالكود اللي ظهرلك، من خانة الإلغاء فوق.</p></details>
+<details><summary>الأسعار حقيقية؟</summary><p>لأ. الموقع كله تجريبي، والأسماء والأسعار للتجربة بس.</p></details>
+</div></section>
+<footer>كات ستايل (نسخة تجريبية) · اتبني بالذكاء الاصطناعي · <a href="admin.html" style="color:var(--gold)">لوحة الصالون</a></footer>
+
 <script>
-const SV=[["قص شعر",120,"قصة حسب ذوقك مع غسيل وتصفيف"],["تظبيط دقن",70,"تحديد وتشذيب بالموس"],["قص شعر + دقن",170,"الباقة الأوفر"],["حلاقة ذقن بالموس والمنشفة السخنة",90,"حلاقة كلاسيك"],["قص شعر أطفال",80,"تحت ١٠ سنين"],["ماسك وتنضيف بشرة",100,"ماسك فحم وتنضيف عميق"],["صبغة شعر",250,"لون كامل مع العناية"],["باقة العريس",700,"قص + دقن + ماسك + مساج + تصفيف"]];
-const EX=[["غسيل وتجفيف",30],["مساج رأس ٥ دقايق",40],["تشميع الحواجب",25],["تنضيف الودن والأنف",20]];
-const BB=[["أحمد","قص كلاسيك وفيد","https://images.pexels.com/photos/18483769/pexels-photo-18483769.jpeg?auto=compress&cs=tinysrgb&w=700"],["محمود","دقن وحلاقة بالموس","https://images.pexels.com/photos/5337979/pexels-photo-5337979.jpeg?auto=compress&cs=tinysrgb&w=700"],["يوسف","ستايلات الشباب والأطفال","https://images.pexels.com/photos/8867537/pexels-photo-8867537.jpeg?auto=compress&cs=tinysrgb&w=700"]];
-const DR=["شاي","قهوة","عصير ليمون","ينسون","من غير"];const TM=[];for(let h=9;h<24;h++){TM.push(h);} 
-const $=i=>document.getElementById(i),K='cs2_bookings';const get=()=>JSON.parse(localStorage.getItem(K)||'[]'),set=v=>localStorage.setItem(K,JSON.stringify(v));
-const fm=h=>{const x=h%12||12;return x+':00 '+(EN?(h<12?'AM':'PM'):(h<12?'ص':'م'))};
-$('sv').innerHTML=SV.map(s=>`<div class="card svc"><div><b>${s[0]}</b><small>${s[2]}</small></div><span class="p">${s[1]} ج</span></div>`).join('');
-$('ex').innerHTML=EX.map(s=>`<div class="card svc"><b>${s[0]}</b><span class="p">${s[1]} ج</span></div>`).join('');
-$('bb').innerHTML=BB.map(b=>`<div class="card bc"><img src="${b[2]}" alt="${b[0]}" loading="lazy"><b>${b[0]}</b><small>${b[1]}</small></div>`).join('');
-$('sel').innerHTML=SV.map((s,i)=>`<option value="${i}">${s[0]} - ${s[1]} ج</option>`).join('');
-let S={b:0,d:0,t:null,dr:0,ex:new Set()};
-const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()+i);return d});
-const dl=d=>['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'][d.getDay()===4?4:d.getDay()===5?5:d.getDay()===6?6:d.getDay()===3?3:d.getDay()];
-const dn=['الأحد','الاتنين','التلات','الأربع','الخميس','الجمعة','السبت'];const ds=d=>d.toISOString().slice(0,10);
-var R=function(){
- $('bch').innerHTML=BB.map((b,i)=>`<span class="chip ${S.b==i?'on':''}" data-b="${i}">${b[0]}</span>`).join('');
- $('dch').innerHTML=days.map((d,i)=>`<span class="chip ${S.d==i?'on':''}" data-d="${i}">${i?tx(dn[d.getDay()]):tx('النهارده')} ${d.getDate()}/${d.getMonth()+1}</span>`).join('');
- const bk=get().filter(x=>x.date==ds(days[S.d])&&x.barber==S.b).map(x=>x.time);
- $('tch').innerHTML=TM.map(h=>{const off=bk.includes(h)||(S.d==0&&h<=new Date().getHours()||(days[S.d].getDay()==5&&h<14));return `<span class="chip ${S.t==h?'on':''} ${off?'x':''}" data-t="${off?'':h}">${fm(h)}</span>`}).join('');
- $('drk').innerHTML=DR.map((x,i)=>`<span class="chip ${S.dr==i?'on':''}" data-dr="${i}">${x}</span>`).join('');
- $('exch').innerHTML=EX.map((x,i)=>`<span class="chip ${S.ex.has(i)?'on':''}" data-e="${i}">${tx(x[0])} +${x[1]}</span>`).join('');
- $('tt').textContent=tot()+' ج'};
-const tot=()=>SV[$('sel').value][1]+[...S.ex].reduce((a,i)=>a+EX[i][1],0);
-document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;const D=c.dataset;
- if(D.b!=null)S.b=+D.b;if(D.d!=null){S.d=+D.d;S.t=null}if(D.t)S.t=+D.t;if(D.dr!=null)S.dr=+D.dr;if(D.e!=null){S.ex.has(+D.e)?S.ex.delete(+D.e):S.ex.add(+D.e)}R()});
-$('sel').onchange=R;
-$('f').onsubmit=e=>{e.preventDefault();if(S.t==null){alert(EN?'Pick a time':'اختار الساعة');return}
- const code=Math.random().toString(36).slice(2,8).toUpperCase();const sv=SV[$('sel').value];
- const b={code,name:$('nm').value,phone:$('ph').value,service:sv[0],barber:S.b,date:ds(days[S.d]),time:S.t,drink:DR[S.dr],extras:[...S.ex].map(i=>EX[i][0]),total:tot(),at:Date.now()};
- set([...get(),b]);$('ok').style.display='block';$('ok').innerHTML=`<b style="color:#2fbf7f">${EN?'Booked':'تم الحجز'} ✔</b><p>${EN?`${b.name}, you booked ${tx(b.service)} with ${tx(BB[b.barber][0])} on ${b.date} at ${fm(b.time)}. Drink: ${tx(b.drink)}. Total ${b.total} EGP.`:`${b.name}، حجزت ${b.service} عند ${BB[b.barber][0]} يوم ${b.date} الساعة ${fm(b.time)}. المشروب: ${b.drink}. الإجمالي ${b.total} ج.`}</p><div>${EN?'Booking code':'كود الحجز'}:</div><div class="code">${code}</div><small>${EN?'Keep the code to cancel.':'احتفظ بالكود عشان تلغي أو تعدّل.'}</small>`;S.t=null;R();$('ok').scrollIntoView({behavior:'smooth'})};
-$('cb').onclick=()=>{const c=$('cc').value.trim().toUpperCase();const a=get();const n=a.filter(x=>x.code!=c);$('cm').textContent=EN?(n.length<a.length?'Booking cancelled.':'Code not found.'):(n.length<a.length?'اتلغى الحجز.':'الكود مش موجود.');set(n);R()};
-
-const EN_={"أحجز إزاي؟": "How do I book?", "أحمد": "Ahmed", "أسئلة": "FAQ", "أقدر ألغي؟": "Can I cancel?", "أيوه، من خانة إلغاء بالكود.": "Yes, from the cancel box with your code.", "إضافات": "Extras", "إضافات تحبها": "Extras you may like", "إلغاء": "Cancel", "إلغاء حجز": "Cancel a booking", "اتجاهات على الخريطة": "Directions on the map", "كلمنا على واتساب 01270781980.": "Message us on WhatsApp 01270781980.", "احجز": "Book", "احجز دلوقتي": "Book now", "احجز ميعادك": "Book your slot", "اختار الخدمة والحلاق واليوم والساعة، واكتب اسمك ورقمك، وهتاخد كود حجز.": "Pick the service, barber, day and time, add your name and phone, and you get a booking code.", "اختار وقتك وهتاخد كود حجز على طول.": "Pick your time and get a booking code right away.", "اضغط على الخدمة اللي عايزها في الحجز تحت.": "Choose the service you want in the booking form below.", "الإجمالي": "Total", "الاسم": "Name", "الباقة الأوفر": "Best value bundle", "الجمعة من ٢ الضهر": "Friday from 2 PM", "الحجز": "Booking", "الحلاق": "Barber", "الحلاقين": "Barbers", "الخدمات": "Services", "الخدمات والأسعار": "Services and prices", "الخدمة": "Service", "الساعة": "Time", "الفراعنة كانوا أول ناس اهتموا بالحلاقة والعناية بالشعر والدقن. واحنا بنكمل الحكاية: مقص نضيف، ماكينة مظبوطة، ومنشفة سخنة، وإنت قاعد على كرسي مريح.": "The pharaohs were among the first to care about hair and beards. We continue the story: a clean blade, a tuned clipper, a hot towel, and you in a comfy chair.", "المكان": "Location", "اليوم": "Day", "باقة العريس": "Groom package", "تأكيد الحجز": "Confirm booking", "تحت ١٠ سنين": "Under 10 years", "تحديد وتشذيب بالموس": "Razor line-up and trim", "تشميع الحواجب": "Eyebrow waxing", "تظبيط دقن": "Beard trim", "تنضيف الودن والأنف": "Ear and nose clean-up", "حلاقة ذقن بالموس والمنشفة السخنة": "Hot towel razor shave", "حلاقة كلاسيك": "Classic shave", "دقن وحلاقة بالموس": "Beard and razor shave", "رقم الموبايل": "Phone number", "ستايل الفراعنة": "Pharaoh style", "ستايل ملوكي على الطريقة الفرعونية. اختار الخدمة والحلاق والميعاد، واحجز في أقل من دقيقة. من غير مكالمات ومن غير طابور.": "A royal look, Pharaoh style. Pick the service, barber and time, and book in under a minute. No calls, no waiting line.", "ستايلات الشباب والأطفال": "Youth and kids styles", "شاي": "Tea", "شوف الأسعار": "See prices", "صبغة شعر": "Hair color", "عايز موقع زي ده لمحلي؟": "Want a site like this for your shop?", "عصير ليمون": "Lemon juice", "غسيل وتجفيف": "Wash and dry", "فريق شغال بخبرة وإيد خفيفة.": "An experienced team with a light hand.", "قص + دقن + ماسك + مساج + تصفيف": "Cut + beard + mask + massage + styling", "قص شعر": "Haircut", "قص شعر + دقن": "Haircut + beard", "قص شعر أطفال": "Kids haircut", "قص شعرك": "Get your haircut", "قص كلاسيك وفيد": "Classic cut and fade", "قصة حسب ذوقك مع غسيل وتصفيف": "Your style, with wash and styling", "قهوة": "Coffee", "كل يوم من ٩ الصبح لـ ١٢ بالليل": "Every day 9 AM to 12 AM", "لون كامل مع العناية": "Full color with care", "ماسك فحم وتنضيف عميق": "Charcoal mask and deep clean", "ماسك وتنضيف بشرة": "Face mask and cleanse", "محمود": "Mahmoud", "مساج رأس ٥ دقايق": "5-minute head massage", "مشروب مجاني معاك": "Free drink with your visit", "من غير": "None", "من غير انتظار": "No waiting", "مواعيد الشغل": "Opening hours", "وسط البلد، الإسماعيلية": "Downtown, Ismailia", "وسط البلد، الإسماعيلية.": "Downtown, Ismailia.", "ينسون": "Anise tea", "يوسف": "Youssef", "حلاقين": "barbers", "خدمات": "services", "٣": "3", "٨": "8", "٩ ص - ١٢ م": "9 AM - 12 AM", "✦ أدوات متعقمة لكل زبون": "✦ Sterilized tools for every customer", "✦ مشروب على حسابنا مع الخدمة": "✦ A drink on us with every service", "✦ ميعاد محجوز يعني مفيش انتظار": "✦ A booked slot means no waiting", "النهارده": "Today", "الأحد": "Sun", "الاتنين": "Mon", "التلات": "Tue", "الأربع": "Wed", "الخميس": "Thu", "الجمعة": "Fri", "السبت": "Sat", "ص": "AM", "م": "PM", "ج": "EGP"};let EN=localStorage.getItem('cs_lang')=='en';
-const tx=(a)=>EN?(EN_[a]||a):a;
-function tr(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const o=n.__o!==undefined?n.__o:(n.__o=n.nodeValue);const k=o.trim();if(!/[\u0600-\u06ff]/.test(o))continue;let v=o;if(EN){if(EN_[k])v=o.replace(k,EN_[k]);else v=o.replace(/(\d+) ج/g,'$1 EGP').replace(/\+(\d+)/g,'+$1');}n.nodeValue=v}
- document.querySelectorAll('input,textarea').forEach(i=>{if(i.dataset.pa===undefined)i.dataset.pa=i.placeholder;i.placeholder=EN?({"اسمك":"Your name","كود الحجز":"Booking code"}[i.dataset.pa]||i.dataset.pa):i.dataset.pa})}
-function setLang(){document.documentElement.lang=EN?'en':'ar';document.getElementById('lg').textContent=EN?'AR':'EN';tr(document.body)}
-document.getElementById('lg').onclick=()=>{EN=!EN;localStorage.setItem('cs_lang',EN?'en':'ar');R();setLang()};
-document.getElementById('dm').onclick=()=>{document.body.classList.toggle('light');localStorage.setItem('cs_theme',document.body.classList.contains('light')?'l':'d')};
-if(localStorage.getItem('cs_theme')=='l')document.body.classList.add('light');
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});document.querySelectorAll('section .card,section h2,.pharaoh>*').forEach(x=>{x.classList.add('rv');io.observe(x)});
-
-
-const R0=R;R=function(){R0();tr(document.body)};R();setLang();</script></body></html>
+const SVC=[["قصة شعر","قص وتشكيل حسب طلبك",120,30],["دقن","تحديد وتشذيب",70,20],["قصة + دقن","الباكدج الكامل",170,45],["حلاقة بالموس","حلاقة ناعمة بمنشفة ساخنة",90,25],["تنظيف بشرة","ماسك وتنظيف",150,30],["قصة أطفال","لحد ١٢ سنة",90,25]];
+const BRB=["أحمد","كريم","يوسف"];
+const TIMES=[];for(let h=9;h<23;h++){TIMES.push(h+":00");TIMES.push(h+":30")}
+const $=id=>document.getElementById(id);
+const KEY="catstyle_bookings";
+const get=()=>JSON.parse(localStorage.getItem(KEY)||"[]"),set=a=>localStorage.setItem(KEY,JSON.stringify(a));
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const fmt=t=>{const[h,m]=t.split(":").map(Number);return ar(((h+11)%12)+1)+":"+ar(String(m).padStart(2,"0"))+(h<12?" ص":" م")};
+$("svcs").innerHTML=SVC.map((s,i)=>`<div class="card svc"><div><h3>${s[0]}</h3><div class="d">${s[1]} · ${ar(s[3])} دقيقة</div></div><div class="row"><span class="price">${ar(s[2])} ج</span><a class="btn" style="padding:8px 18px;font-size:15px" href="#book" onclick="$('svc').value=${i};draw()">احجز</a></div></div>`).join("");
+$("brb").innerHTML=BRB.map(b=>`<div class="card barber"><div class="av">${b[0]}</div><b>${b}</b><br><small>حلاق محترف</small></div>`).join("");
+$("svc").innerHTML=SVC.map((s,i)=>`<option value="${i}">${s[0]} - ${ar(s[2])} ج</option>`).join("");
+$("brbSel").innerHTML='<option value="any">أي حلاق متاح</option>'+BRB.map(b=>`<option>${b}</option>`).join("");
+const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());$("date").value=d.toISOString().slice(0,10);$("date").min=$("date").value;
+let sel=null;
+function taken(date,time,b){const bk=get().filter(x=>x.date===date&&x.time===time);if(b==="any")return bk.length>=BRB.length;return bk.some(x=>x.barber===b||x.barber==="any"&&bk.length>=BRB.length)||bk.some(x=>x.barber===b)}
+function draw(){const date=$("date").value,b=$("brbSel").value;const now=new Date();const today=$("date").min===date;
+$("slots").innerHTML=TIMES.map(t=>{const[h,m]=t.split(":").map(Number);const past=today&&(h*60+m<=now.getHours()*60+now.getMinutes());const off=past||taken(date,t,b);return `<button type="button" class="slot${sel===t&&!off?" sel":""}" data-t="${t}" ${off?"disabled":""}>${fmt(t)}</button>`}).join("");
+if(sel&&document.querySelector(`.slot[data-t="${sel}"][disabled]`))sel=null;
+const s=SVC[$("svc").value];$("sum").textContent=sel?`${s[0]} · ${ar(s[2])} جنيه · ${$("date").value} · ${fmt(sel)}`:"اختار الساعة";}
+$("slots").onclick=e=>{const t=e.target.closest(".slot");if(t&&!t.disabled){sel=t.dataset.t;draw()}};
+["svc","date","brbSel"].forEach(i=>$(i).onchange=draw);
+$("f").onsubmit=e=>{e.preventDefault();const n=$("name").value.trim(),p=$("phone").value.trim();
+if(n.length<2)return $("err").textContent="اكتب اسمك";
+if(!/^01[0125]\d{8}$/.test(p.replace(/[٠-٩]/g,c=>"٠١٢٣٤٥٦٧٨٩".indexOf(c))))return $("err").textContent="رقم الموبايل لازم يبقى ١١ رقم ويبدأ بـ 01";
+if(!sel)return $("err").textContent="اختار الساعة";
+const date=$("date").value,b=$("brbSel").value;if(taken(date,sel,b)){draw();return $("err").textContent="الميعاد ده اتحجز، اختار غيره"}
+$("err").textContent="";const code="CS"+Math.random().toString(36).slice(2,6).toUpperCase();const s=SVC[$("svc").value];
+const a=get();a.push({code,name:n,phone:p.slice(0,4)+"****"+p.slice(-3),svc:s[0],price:s[2],barber:b,date,time:sel,at:Date.now()});set(a);
+$("okt").textContent=`${n}، حجزت ${s[0]} يوم ${date} الساعة ${fmt(sel)} (${b==="any"?"أي حلاق":"عند "+b}).`;$("okc").textContent=code;$("ok").style.display="block";$("ok").scrollIntoView({behavior:"smooth",block:"center"});sel=null;draw()};
+$("cb").onclick=()=>{const c=$("cc").value.trim().toUpperCase(),a=get(),i=a.findIndex(x=>x.code===c);if(i<0){$("cm").style.color="var(--bad)";return $("cm").textContent="الكود مش موجود"}a.splice(i,1);set(a);$("cm").style.color="var(--ok)";$("cm").textContent="تم إلغاء الحجز";draw()};
+draw();
+</script>
+</body></html>
