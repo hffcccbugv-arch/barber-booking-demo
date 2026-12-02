@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة الصالون (تجريبية)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>body{margin:0;background:#0e0e10;color:#f4f1ea;font-family:'Cairo','Noto Kufi Arabic',sans-serif}.w{max-width:1000px;margin:auto;padding:20px}.demo{background:#d4a24c;color:#111;text-align:center;font-weight:800;padding:6px}
+h1{color:#d4a24c;margin:10px 0}.k{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.k div{background:#18181c;border:1px solid #2a2a31;border-radius:14px;padding:14px 22px}.k b{display:block;font-size:28px;color:#d4a24c}
+table{width:100%;border-collapse:collapse;background:#18181c;border-radius:14px;overflow:hidden}th,td{padding:12px;text-align:right;border-bottom:1px solid #2a2a31;font-size:15px}th{color:#a6a39a}
+button,select{background:#101014;color:#f4f1ea;border:1px solid #2a2a31;border-radius:8px;padding:8px 12px;font:700 14px 'Cairo'}button.d{color:#ef5350;cursor:pointer}.em{padding:30px;text-align:center;color:#a6a39a}a{color:#d4a24c}</style></head>
+<body><div class="demo">لوحة الصالون - نسخة تجريبية (بيانات تجريبية على جهازك بس)</div><div class="w">
+<h1>لوحة الصالون ✂</h1><a href="index.html">← رجوع للموقع</a>
+<div class="k"><div><b id="n">٠</b>حجوزات</div><div><b id="t">٠</b>إجمالي (ج)</div><div><b id="td">٠</b>حجوزات النهارده</div></div>
+<div style="margin-bottom:12px">فلتر: <select id="fl"><option value="all">كل الحجوزات</option><option value="today">النهارده</option></select></div>
+<div id="tb"></div></div>
+<script>
+const KEY="catstyle_bookings",ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+const get=()=>JSON.parse(localStorage.getItem(KEY)||"[]");
+function r(){const a=get().sort((x,y)=>(x.date+x.time.padStart(5,"0")).localeCompare(y.date+y.time.padStart(5,"0")));const d=new Date();d.setMinutes(d.getMinutes()-d.getTimezoneOffset());const today=d.toISOString().slice(0,10);
+const f=document.getElementById("fl").value==="today"?a.filter(x=>x.date===today):a;
+document.getElementById("n").textContent=ar(a.length);document.getElementById("t").textContent=ar(a.reduce((s,x)=>s+x.price,0));document.getElementById("td").textContent=ar(a.filter(x=>x.date===today).length);
+document.getElementById("tb").innerHTML=f.length?`<table><tr><th>الكود</th><th>الاسم</th><th>الموبايل</th><th>الخدمة</th><th>الحلاق</th><th>اليوم</th><th>الساعة</th><th></th></tr>`+f.map(x=>`<tr><td>${x.code}</td><td>${x.name}</td><td dir="ltr">${x.phone}</td><td>${x.svc}</td><td>${x.barber==="any"?"أي حلاق":x.barber}</td><td>${x.date}</td><td>${x.time}</td><td><button class="d" onclick="del('${x.code}')">حذف</button></td></tr>`).join("")+"</table>":'<div class="em">مفيش حجوزات لسه. جرّب تحجز من الموقع.</div>'}
+function del(c){localStorage.setItem(KEY,JSON.stringify(get().filter(x=>x.code!==c)));r()}
+document.getElementById("fl").onchange=r;r();
+</script></body></html>
