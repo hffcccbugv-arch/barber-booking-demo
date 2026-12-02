@@ -1,0 +1,30 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>لوحة صاحب الصالون</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>:root{--g:#d9a93f;--g2:#f2d27a}*{box-sizing:border-box}body{margin:0;background:#0b0a09;color:#f4ede0;font-family:Cairo,sans-serif}.demo{background:var(--g);color:#1a1205;text-align:center;font-weight:800;padding:6px}
+.w{max-width:1100px;margin:auto;padding:20px 18px}h1{color:var(--g2)}h2{color:var(--g2);margin-top:34px}.k{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}.k div{background:#171412;border:1px solid #d9a93f44;border-radius:14px;padding:16px}.k b{display:block;font-size:30px;color:var(--g2)}
+table{width:100%;border-collapse:collapse;background:#171412;border-radius:12px;overflow:hidden}th,td{padding:10px;text-align:right;border-bottom:1px solid #2a2520;font-size:14px}th{color:var(--g2)}
+.btn{background:linear-gradient(135deg,var(--g2),var(--g));color:#1a1205;font-weight:800;border:0;border-radius:10px;padding:8px 16px;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}.btn.o{background:none;border:1px solid var(--g);color:var(--g2)}
+textarea,select{width:100%;background:#0f0d0b;border:1px solid #d9a93f55;color:#f4ede0;border-radius:10px;padding:10px;font:inherit}.note{color:#b9ad98;font-size:14px}.sc{overflow-x:auto}</style></head><body>
+<div class="w">
+<h1>لوحة صاحب الصالون</h1><p><a class="btn o" href="index.html">رجوع للموقع</a> <button class="btn o" id="demo">تحميل بيانات نموذجية</button> <button class="btn o" id="clr">مسح الكل</button></p>
+<div class="k" id="k"></div>
+<h2>الزباين</h2><p class="note">متجمّعين من الحجوزات حسب رقم الموبايل.</p><div class="sc"><table id="cu"></table></div>
+<h2>اعمل عرض</h2><p class="note">اكتب العرض واختار مين يوصله. الموقع مش بيبعت حاجة لوحده: كل زر بيفتح واتساب برسالة جاهزة وإنت اللي تدوس إرسال.</p>
+<select id="aud"><option value="all">كل الزباين</option><option value="vip">الزباين اللي جُم مرتين أو أكتر</option></select><br><br>
+<textarea id="msg" rows="4">أهلا {الاسم}! عرض الأسبوع في Mazen Pharaoh Style: خصم ٢٠٪ على قص الشعر + الدقن لو حجزت من الموقع.</textarea><div class="sc"><table id="of"></table></div>
+<h2>كل الحجوزات</h2><div class="sc"><table id="bk"></table></div></div>
+<script>
+const K='cs2_bookings',B=['أحمد','محمود','يوسف'];const get=()=>JSON.parse(localStorage.getItem(K)||'[]'),set=v=>localStorage.setItem(K,JSON.stringify(v));
+const fm=h=>(h%12||12)+':00 '+(h<12?'ص':'م');const $=i=>document.getElementById(i);
+function seed(){const d=n=>{const x=new Date();x.setDate(x.getDate()+n);return x.toISOString().slice(0,10)};
+ set([["سامي","01000000001","قص شعر + دقن",0,d(-3),11,"شاي",170],["سامي","01000000001","تظبيط دقن",0,d(1),13,"قهوة",70],["كريم","01000000002","قص شعر",1,d(0),17,"عصير ليمون",120],["هاني","01000000003","باقة العريس",2,d(2),15,"ينسون",700],["هاني","01000000003","قص شعر",2,d(-10),12,"شاي",120],["زياد","01000000004","قص شعر أطفال",1,d(1),16,"من غير",80]].map((r,i)=>({code:'DEMO'+i,name:r[0],phone:r[1],service:r[2],barber:r[3],date:r[4],time:r[5],drink:r[6],extras:[],total:r[7],at:i})))}
+function R(){const a=get();const sum=a.reduce((s,x)=>s+x.total,0);const cs={};a.forEach(x=>{const c=cs[x.phone]||(cs[x.phone]={name:x.name,phone:x.phone,n:0,t:0});c.n++;c.t+=x.total});const C=Object.values(cs);
+ $('k').innerHTML=`<div><b>${a.length}</b>حجز</div><div><b>${C.length}</b>زبون</div><div><b>${C.filter(c=>c.n>1).length}</b>زبون متكرر</div><div><b>${sum} ج</b>قيمة الحجوزات</div>`;
+ $('cu').innerHTML='<tr><th>الاسم</th><th>الموبايل</th><th>عدد الحجوزات</th><th>إجمالي</th></tr>'+C.map(c=>`<tr><td>${c.name}</td><td>${c.phone}</td><td>${c.n}</td><td>${c.t} ج</td></tr>`).join('');
+ const vip=$('aud').value=='vip';const T=C.filter(c=>!vip||c.n>1);
+ $('of').innerHTML='<tr><th>الزبون</th><th></th></tr>'+T.map(c=>{const m=$('msg').value.replace('{الاسم}',c.name.split(' ')[0]);const ph='2'+c.phone.replace(/^0/,'');return `<tr><td>${c.name}</td><td><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${ph}?text=${encodeURIComponent(m)}">افتح واتساب برسالة جاهزة</a></td></tr>`}).join('');
+ $('bk').innerHTML='<tr><th>الكود</th><th>الاسم</th><th>الخدمة</th><th>الحلاق</th><th>اليوم</th><th>الساعة</th><th>مشروب</th><th>إجمالي</th><th></th></tr>'+a.sort((x,y)=>(x.date+x.time)<(y.date+y.time)?-1:1).map(x=>`<tr><td>${x.code}</td><td>${x.name}</td><td>${x.service}</td><td>${B[x.barber]}</td><td>${x.date}</td><td>${fm(x.time)}</td><td>${x.drink}</td><td>${x.total}</td><td><button class="btn o" data-c="${x.code}">حذف</button></td></tr>`).join('')}
+document.addEventListener('click',e=>{const c=e.target.dataset.c;if(c){set(get().filter(x=>x.code!=c));R()}});
+$('demo').onclick=()=>{seed();R()};$('clr').onclick=()=>{set([]);R()};$('aud').onchange=R;$('msg').oninput=R;
+if(!get().length)seed();R();
+</script></body></html>
